@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ping Pong</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="app">
+
+
+
+        <section class="screen home-screen active" id="homeScreen">
+
+            <div class="home-content">
+
+                <h1>Ping Pong</h1>
+
+                <div class="home-scores">
+
+                    <p>
+                        Score:
+                        <span id="homeScore">0</span>
+                    </p>
+
+                    <p>
+                        Top Score:
+                        <span id="bestScore">0</span>
+                    </p>
+
+                </div>
+
+                <button class="white-button start-button" id="startButton">
+                    Start
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+
+        <section class="screen level-screen" id="levelScreen">
+
+            <div class="level-content">
+
+                <button class="easter-egg-button" id="easterEggButton">
+                    Easter Egg
+                </button>
+
+                <div class="level-list">
+
+                    <button class="white-button level-button" data-level="easy">
+                        Easy
+                    </button>
+
+                    <button class="white-button level-button" data-level="medium">
+                        Medium
+                    </button>
+
+                    <button class="white-button level-button" data-level="hard">
+                        Hard
+                    </button>
+
+                </div>
+
+                <button class="back-button" id="backHomeButton">
+                    ← Back
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="screen game-screen" id="gameScreen">
+
+            <canvas
+                id="gameCanvas"
+                width="1280"
+                height="720"
+                aria-label="Ping Pong game"
+            ></canvas>
+
+            <div class="game-hud">
+
+                Score:
+                <span id="playerScore">0</span>
+
+            </div>
+
+
+
+            <div class="game-overlay hidden" id="gameOverlay">
+
+                <div class="overlay-card">
+
+                    <h2 id="overlayTitle">
+                        PAUSED
+                    </h2>
+
+                    <p id="overlayMessage">
+                        Press resume when you are ready.
+                    </p>
+
+                    <button class="white-button" id="overlayButton">
+                        RESUME
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
